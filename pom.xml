@@ -15,8 +15,8 @@
         <quarkus.platform.version>3.33.4.1</quarkus.platform.version>
         <skipITs>true</skipITs>
         <surefire-plugin.version>3.6.0</surefire-plugin.version>
-        <spotless.version>3.10.4</spotless.version>
-        <jacoco.version>0.8.15</jacoco.version>
+        <spotless.version>3.12.0</spotless.version>
+        <jacoco.version>0.8.16</jacoco.version>
     </properties>
 
     <dependencyManagement>
